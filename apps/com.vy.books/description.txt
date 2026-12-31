@@ -1,0 +1,3 @@
+Books from Project Gutenberg, the Internet Archive and Wikisource, and LibriVox's audiobooks. Search, or take up one of those you read lately.
+Where the system has a voice, Books reads aloud, the sentence marked as it goes.
+With a memory card a book can be kept, to read it without a network.
