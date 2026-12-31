@@ -1,0 +1,2 @@
+Four small instruments on four tabs.
+The compass and the level need a device that has the sensors. The ruler goes by the display's own size, where the system knows it. The light is the display, white and kept on.
