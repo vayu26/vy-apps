@@ -1,0 +1,3 @@
+Each sensor of each chip with its reading now; its page has the graph, the least, the mean and the most, and what the chip says of itself.
+A recording goes to the memory card as a table.
+Tools, where there is the sensor for them: a compass, a level, an altimeter, a metal detector, the air, the light, what is near, a step counter.
