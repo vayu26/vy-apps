@@ -1,0 +1,3 @@
+MP3 and WAV from the memory card, folder by folder: touch a track and the rest of its folder follows, in order, mixed or again and again.
+It plays on behind other apps and with the display asleep.
+Radio stations of the whole world, by country.
