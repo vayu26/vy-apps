@@ -1,0 +1,1 @@
+A playlist shows all its songs, up to 200. Before, only the first 60 were there. On a round display its rows follow the glass to the end. In a folder of more than 560 songs, the one you touch is the one that plays. The cover of what plays is shown again.
