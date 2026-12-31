@@ -1,0 +1,3 @@
+Some networks show a page before they let you out. This shows what the page asks as plain fields and buttons; nothing of the page itself runs.
+Nothing is sent before you press a button, and nothing you typed is kept.
+A page that is nothing without its scripts it cannot do, and says so.
