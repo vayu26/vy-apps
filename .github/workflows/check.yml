@@ -1,0 +1,29 @@
+# What the store will say to a request, said at once. The store does not go by this: its own job looks again, on its owner's computer.
+# Nothing a request brings is run here: the check reads its files as data, from the commit, with the SDK of the main branch's version.
+name: check
+on:
+  pull_request:
+    paths: ["**"]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - name: The request, as objects
+        run: git fetch --quiet origin "+refs/pull/${{ github.event.number }}/head:refs/remotes/request"
+      - name: The SDK, by its commit (git itself sees to it that it is that one)
+        run: |
+          c="$(cat sdk-commit)"
+          case "$c" in *[!0-9a-f]*|"") echo "sdk-commit: no commit"; exit 1;; esac
+          git init --quiet "$RUNNER_TEMP/sdk"
+          git -C "$RUNNER_TEMP/sdk" fetch --quiet --depth 1 "${SDK_FROM:-https://github.com/vayu26/vy-sdk}" "$c"
+          git -C "$RUNNER_TEMP/sdk" checkout --quiet --detach "$c"
+      - name: What the store will say
+        run: python3 "$RUNNER_TEMP/sdk/tools/vy" request --main HEAD refs/remotes/request
