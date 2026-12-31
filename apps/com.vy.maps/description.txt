@@ -1,0 +1,2 @@
+OpenStreetMap's map, drawn on the device itself: sharp at every size and turned any way.
+Look for a place, see what is where you touched, and the way from one place to another, step by step.
