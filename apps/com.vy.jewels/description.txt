@@ -1,0 +1,2 @@
+Tap a gem and then one beside it, or swipe, and the two change places. Three or more alike in a line go away, and what falls after them can make the next line.
+A swap that lines up nothing goes back.
