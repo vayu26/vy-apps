@@ -1,1 +1,1 @@
-On a round display a long list -- many saved places, a way of many steps -- is as wide as the glass at every row, to its end.
+Every saved place is in the list, up to 120, and every step of a way, up to 96. Before, only the first 40 were.
