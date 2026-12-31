@@ -1,0 +1,2 @@
+The memory card, folder by folder, by name, date or size, and how much of it is free.
+Rename, move and delete, and make new folders. Deleting asks first.
