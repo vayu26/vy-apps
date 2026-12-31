@@ -1,0 +1,4 @@
+Weeks to scroll through, the days with something planned marked, and each day's list under them.
+An event is for all day or for a time, once, weekly, monthly or yearly.
+A reminder comes at its time, or 10 minutes, an hour or a day before, also with the display asleep and Calendar closed.
+Up to 96 events, kept on the device.
