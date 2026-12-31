@@ -1,0 +1,1 @@
+On a round display every row of the list of cities is as wide as the glass is there. Before, the rows from the middle of the list on were too narrow, and some hung over the edge.
