@@ -1,0 +1,3 @@
+One touch records, one stops. The time and the level show meanwhile.
+Memos are WAV files in Documents/Recorder on the memory card, where Music, Files and a computer find them.
+The microphone listens only while Recorder is in front.
