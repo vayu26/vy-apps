@@ -1,0 +1,2 @@
+Write it down; it keeps itself. A note is named after its first line, and found by a word of its name.
+Each is a plain text file in Documents/Notes on the memory card, where a computer finds it too.
