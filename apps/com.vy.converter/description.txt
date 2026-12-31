@@ -1,0 +1,2 @@
+Length, weight, temperature, volume, area, speed, time, data, pressure and energy: a number in one unit, at once in the other.
+Currencies by the European Central Bank's reference rates. The last ones are kept for when there is no network, with their date.
