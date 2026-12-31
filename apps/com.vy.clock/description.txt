@@ -1,0 +1,3 @@
+Six alarms, each once or on days of the week. They ring with the app closed and the display asleep, until you stop them or let them come back in nine minutes.
+The time in six cities, with their own summer time.
+A stopwatch with laps that goes on with the app closed, and a timer.
