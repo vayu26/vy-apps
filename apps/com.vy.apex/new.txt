@@ -1,0 +1,1 @@
+See-through parts (the mini-map, the shadows) are see-through now, not solid.
