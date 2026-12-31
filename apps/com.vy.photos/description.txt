@@ -1,0 +1,2 @@
+A wall of small pictures for each folder. Touch one to see it on the whole display, swipe to the next, touch twice to come closer.
+Its details are a touch away, and it can be deleted.
