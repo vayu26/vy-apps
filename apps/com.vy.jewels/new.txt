@@ -1,1 +1,1 @@
-The glow and shadows draw see-through now, not solid.
+Gems that line up fade away as they go. Before, all but the round ones stayed solid until they were gone.
