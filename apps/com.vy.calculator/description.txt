@@ -1,0 +1,3 @@
+The line stands as you type it, with its value so far under it. The usual order of operations, brackets, percent, powers and the functions of a school calculator, in degrees or radians.
+The last results stay above the line: touch one to go on with it.
+0.1 + 0.2 is 0.3 here.
