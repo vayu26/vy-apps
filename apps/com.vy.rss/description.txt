@@ -1,0 +1,3 @@
+Follow sites by their feeds: put in a feed's address, or a site's, and it is found.
+Where a feed gives only a line or two, the article is read from its page, with nothing around it.
+With a memory card, what was fetched can be read without a network.
