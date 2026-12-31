@@ -1,0 +1,2 @@
+The weather in the cities you keep: now, hour by hour, and for seven days, in Celsius or Fahrenheit.
+The forecast is Open-Meteo's. The last one stays for when there is no network, and says how old it is.
