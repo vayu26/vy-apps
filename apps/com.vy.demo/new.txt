@@ -1,1 +1,1 @@
-The mountains are far off again, not the ground at your feet, and the sun is a sun: round, in a glow, low behind them. The scene asks less of the device, too.
+Smoother on small devices: the mountains, the sea and the shape over the mirrored floor ask much less of them. Version 1.0.1 asked more, whatever its notes said. What you see is nearly the same; the sun has an even glow now.
