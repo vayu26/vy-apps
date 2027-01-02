@@ -1,2 +1,2 @@
 A sunrise over the mountains, a sailing boat at dusk, a twisting column, balls dancing over a chessboard: what the emulated Genesis can do, made by us from the first pixel on.
-It runs by itself and starts again at the end. The Start button or A go on to the next part. There is music in it, but you can't hear it yet: the system's Genesis has no sound so far. It needs a device whose system runs Genesis cartridges.
+It runs by itself and starts again at the end. The Start button or A go on to the next part. It has music: turn on Sound in the settings of the Genesis app, then start it again. It needs a device whose system runs Genesis cartridges.
