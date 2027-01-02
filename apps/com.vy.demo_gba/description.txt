@@ -1,0 +1,2 @@
+A flight over islands, the evening over the sea, a tunnel, sixty spheres above a mirrored floor: what the emulated GBA can do, made by us from the first pixel to the last note.
+It runs by itself and starts again at the end. The Start button or A go on to the next part, B goes back one. It needs a device whose system runs GBA cartridges.
